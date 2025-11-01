@@ -1,0 +1,892 @@
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(120, 180, 206, 0.363);
+    overflow-x: hidden;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.logo img {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 45px;
+}
+
+/* Navigation */
+nav {
+    text-align: right;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-family: Georgia;
+    padding: 10px 15px;
+    font-weight: bold;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: rgb(0, 157, 255);
+    background-color: black;
+    border-radius: 20px;
+}
+
+/* Heading Styles */
+.heading h1 {
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    color: red;
+    font-size: 2rem;
+    padding: 20px 10px;
+}
+
+.heading p {
+    font-size: 16px;
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 10px;
+    line-height: 1.6;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+}
+
+/* Banner Video */
+.banner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    
+    
+    max-width: 100%;
+}
+
+.banner video {
+    z-index: -1;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+}
+
+.word {
+    position: relative;
+    z-index: 1;
+}
+
+.word h2 {
+    margin-top: 15vh;
+    margin-left: 5%;
+    font-size: 1.5rem;
+    color: white;
+    padding: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 1;
+    max-width: 90%;
+    word-wrap: break-word;
+}
+
+/* Services Section */
+.ourservice {
+    margin-top: 50vh;
+    background-color: rgb(188, 187, 187);
+    padding: 30px 20px;
+}
+
+.ourservice h2 {
+    text-align: center;
+    color: red;
+    font-weight: bold;
+    font-size: 28px;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
+    width: 100%;
+}
+
+.container img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    aspect-ratio: 500/350;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.service {
+    text-align: center;
+    background-color: azure;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.service button {
+    font-weight: bold;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+}
+
+.service h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 15px 0;
+}
+
+.service button:hover {
+    background-color: black;
+    color: white;
+}
+
+/* Footer */
+footer {
+    min-height: 60px;
+    text-align: center;
+    padding: 20px 10px;
+    font-size: 14px;
+}
+
+/* About Page Styles */
+.abouthead {
+    font-size: 1.5rem;
+    text-decoration: underline;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.aboutbody {
+    font-family: sans-serif;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.aboutbody h2 {
+    text-decoration: underline;
+    font-weight: bold;
+    font-family: 'Trebuchet MS';
+    color: red;
+    font-size: 1.5rem;
+    margin-top: 20px;
+}
+
+.aboutbody p {
+    font-size: 18px;
+    font-family: Georgia;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.listt {
+    font-size: 18px;
+    font-family: Georgia;
+    padding-left: 20px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.listt ol {
+    padding-left: 25px;
+}
+
+.listt li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.visio p {
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.equality {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.equality > div {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.equality video {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    aspect-ratio: 700/600;
+    object-fit: cover;
+    position: relative;
+    border-radius: 10px;
+}
+
+.force img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    aspect-ratio: 700/600;
+    object-fit: cover;
+    padding-left: 0;
+    border-radius: 10px;
+}
+
+.equality h2 {
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    padding-left: 0;
+    padding-top: 5px;
+    margin-bottom: 15px;
+}
+
+/* Contact Page */
+.contact {
+    text-align: center;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form input {
+    width: 100%;
+    max-width: 500px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+form textarea {
+    width: 100%;
+    max-width: 500px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-family: inherit;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    resize: vertical;
+}
+
+.phone img {
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Additional responsive fixes */
+.image-section {
+    padding: 20px;
+}
+
+.image-section img {
+    width: 100% !important;
+    max-width: 900px !important;
+    margin-left: 0 !important;
+    margin: 20px auto !important;
+    display: block;
+    border-radius: 40px;
+    height: auto;
+}
+
+/* Laws page responsive styles */
+article {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.article-content {
+    padding: 20px;
+}
+
+.article-content h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.article-content p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.section-title {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card {
+    margin-bottom: 20px;
+}
+
+/* Fix for laws.html navigation */
+nav[style*="margin-top"] {
+    margin-top: 20px !important;
+}
+
+/* Fix for contact page spacing */
+.contact div[style*="margin-top"] {
+    margin-top: 2rem !important;
+}
+
+/* Responsive video container for banner and contact spacing */
+@media (max-width: 768px) {
+    .banner {
+        height: 300px;
+        min-height: 250px;
+    }
+    
+    .word {
+        margin-bottom: 20px;
+    }
+    
+    .word h2 {
+        font-size: 1.3rem;
+        margin-top: 12vh;
+        padding: 15px;
+    }
+    
+    .contact div[style*="margin-top"] {
+        margin-top: 1.5rem !important;
+    }
+}
+
+/* Responsive Media Queries */
+
+/* Tablet Styles */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .logo img {
+        width: 180px;
+    }
+
+    nav {
+        justify-content: flex-end;
+        padding: 10px 20px;
+    }
+
+    nav a {
+        font-size: 18px;
+        padding: 12px 18px;
+    }
+
+    .heading h1 {
+        font-size: 2.5rem;
+    }
+
+    .heading p {
+        font-size: 18px;
+    }
+
+    .banner {
+        height: 350px;
+    }
+
+    .word h2 {
+        font-size: 2rem;
+        margin-left: 3%;
+        padding: 20px;
+    }
+
+    .ourservice {
+        margin-top: 35vh;
+        padding: 40px 30px;
+    }
+
+    .ourservice h2 {
+        font-size: 32px;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 0 20px;
+    }
+
+    .equality {
+        flex-direction: row;
+        gap: 30px;
+        padding: 25px 30px;
+        align-items: flex-start;
+    }
+
+    .equality > div {
+        flex: 1;
+    }
+
+    .equality h2 {
+        font-size: 24px;
+        padding-left: 0;
+    }
+
+    .aboutbody {
+        padding: 25px 30px;
+    }
+
+    .aboutbody h2 {
+        font-size: 1.8rem;
+    }
+
+    .aboutbody p,
+    .listt {
+        font-size: 20px;
+    }
+
+    .force img {
+        padding-left: 0;
+        width: 100%;
+    }
+
+    form {
+        max-width: 600px;
+    }
+
+    form input,
+    form textarea {
+        max-width: 600px;
+    }
+
+    article {
+        padding: 25px 20px;
+    }
+
+    .article-content {
+        padding: 20px;
+    }
+
+    .article-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+/* Desktop Styles */
+@media (min-width: 1024px) {
+    .logo img {
+        width: 200px;
+    }
+
+    nav {
+        padding: 15px 30px;
+        justify-content: flex-end;
+    }
+
+    nav a {
+        font-size: 20px;
+        padding: 15px 20px;
+    }
+
+    .heading h1 {
+        font-size: 3rem;
+    }
+
+    .heading p {
+        font-size: 20px;
+    }
+
+    .banner {
+        height: 400px;
+    }
+
+    .word h2 {
+        font-size: 2.5rem;
+        margin-left: 3rem;
+        margin-top: 20vh;
+        padding: 25px;
+    }
+
+    .ourservice {
+        margin-top: 35vh;
+        padding: 50px 40px;
+    }
+
+    .ourservice h2 {
+        font-size: 40px;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        padding: 0 30px;
+    }
+
+    .container img {
+        max-width: 500px;
+        width: 100%;
+    }
+
+    .equality {
+        gap: 60px;
+        padding: 30px 40px;
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .equality > div {
+        flex: 1;
+    }
+
+    .equality video {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .force img {
+        max-width: 100%;
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .equality h2 {
+        font-size: 30px;
+        padding-left: 2rem;
+    }
+
+    .aboutbody {
+        padding: 30px 40px;
+    }
+
+    .aboutbody h2 {
+        font-size: 2rem;
+    }
+
+    .aboutbody p,
+    .listt {
+        font-size: 23px;
+    }
+
+    form {
+        max-width: 700px;
+    }
+
+    form input {
+        max-width: 700px;
+        height: 60px;
+    }
+
+    form textarea {
+        max-width: 700px;
+    }
+
+    footer {
+        padding-top: 30px;
+        font-size: 16px;
+    }
+
+    article {
+        padding: 30px 40px;
+    }
+
+    .article-content {
+        padding: 25px;
+    }
+
+    .article-content h3 {
+        font-size: 1.6rem;
+    }
+
+    .article-content p {
+        font-size: 18px;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* Large Desktop Styles */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .word h2 {
+        margin-left: 5rem;
+    }
+}
+
+/* Mobile Navigation Improvements */
+@media (max-width: 767px) {
+    nav {
+        text-align: center;
+        padding: 10px 5px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px 12px;
+        margin: 3px;
+        flex: 0 0 auto;
+    }
+
+    .logo {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .heading p br {
+        display: block;
+    }
+
+    .heading p {
+        padding: 10px 15px;
+    }
+
+    .ourservice {
+        margin-top: 30vh;
+        padding: 20px 15px;
+    }
+
+    .aboutbody {
+        padding: 15px;
+    }
+
+    .equality {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .equality video,
+    .force img {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 0;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact {
+        padding: 15px 10px;
+    }
+
+    form input,
+    form textarea {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    article {
+        padding: 15px;
+    }
+
+    .article-content {
+        padding: 15px;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        padding: 15px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+}
+
+/* Extra Small Devices */
+@media (max-width: 480px) {
+    .logo img {
+        width: 120px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 6px 8px;
+        margin: 2px;
+    }
+
+    .heading h1 {
+        font-size: 1.5rem;
+        padding: 15px 10px;
+    }
+
+    .heading p {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    .banner {
+        height: 250px;
+        min-height: 200px;
+    }
+
+    .word h2 {
+        font-size: 1.1rem;
+        margin-top: 8vh;
+        margin-left: 3%;
+        padding: 15px;
+    }
+
+    .ourservice {
+        margin-top: 25vh;
+        padding: 15px 10px;
+    }
+
+    .ourservice h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .service {
+        padding: 15px;
+    }
+
+    .service h3 {
+        font-size: 16px;
+        margin: 10px 0;
+    }
+
+    .service button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .contact {
+        font-size: 16px;
+        padding: 15px 10px;
+    }
+
+    .phone img {
+        width: 80px;
+    }
+
+    .aboutbody {
+        padding: 12px 10px;
+    }
+
+    .aboutbody h2 {
+        font-size: 1.2rem;
+        margin-top: 15px;
+    }
+
+    .aboutbody p,
+    .listt {
+        font-size: 15px;
+    }
+
+    .equality {
+        padding: 15px 10px;
+        gap: 20px;
+    }
+
+    .equality h2 {
+        font-size: 18px;
+        padding-left: 0;
+    }
+
+    .equality video,
+    .force img {
+        aspect-ratio: 16/9;
+    }
+
+    footer {
+        font-size: 11px;
+        padding: 15px 10px;
+    }
+
+    form input {
+        height: 45px;
+        font-size: 14px;
+        padding-left: 15px;
+    }
+
+    form textarea {
+        height: 120px;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    article {
+        padding: 15px 10px;
+    }
+
+    .article-content {
+        padding: 15px;
+    }
+
+    .article-content h3 {
+        font-size: 1.1rem;
+    }
+
+    .article-content p {
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+        padding: 15px;
+    }
+}
+
+
